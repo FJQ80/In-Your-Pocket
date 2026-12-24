@@ -1908,8 +1908,7 @@ function drawSeal(x, cx, cy, r, kind, col){
 }
 function wrapLetterLines(ctx, text, maxW){
   const lines = [];
-  for(const para of (text || '').split('
-')){
+  for(const para of (text || '').split('\n')){
     let line = '';
     for(const word of para.split(' ')){
       const candidate = line ? line + ' ' + word : word;
